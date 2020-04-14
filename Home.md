@@ -4,7 +4,7 @@
 ## Behaviour
 
 This is essentially the gatekeeper of the external interfaces to the System.
-Hands out command to power status of the components, communicates with system UI and External System Controller. Passes on data and image requests. Manages secure communication. Manages Firewall for target
+Communicates with system and External System Controller. Passes on data and image requests. Manages secure communication. Manages Firewall for target. Checks whether devices are on the network.
 
 ## Requirements
 
