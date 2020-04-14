@@ -24,3 +24,4 @@ Communicates with system and External System Controller. Passes on data and imag
 | Data Info              | Data Response           |
 | Status Update          | Device Found            |
 |                        | Authentication Response |
+| Request Access         | Access Response         |
