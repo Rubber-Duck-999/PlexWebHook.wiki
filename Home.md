@@ -21,6 +21,5 @@ Hands out command to power status of the components, communicates with system UI
 | Request Data           | Event NAC               |
 | Authentication Request | Request Database        |
 | Data Info              | Data Response           |
-|                        | Failure (Component)     |
+| Status Update          | Device Found            |
 |                        | Authentication Response |
-|                        | Device Found            |
