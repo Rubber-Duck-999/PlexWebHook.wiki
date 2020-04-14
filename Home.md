@@ -12,6 +12,7 @@ Communicates with system and External System Controller. Passes on data and imag
 1. Must check whether on the network currently the expected mac addresses of the user's mobile phones are connected, if so it must publish a Topic with time found of the phone found, Device Found.
 1. If a authentication request is received then the ip address must be translated to whether its the same device communicating. 
 1. If a status update has been received then it must publish in a data info topic if a connection is setup.
+1. If a Request Access is recieved the pin must be checked against the current pin set and if correct or incorrect return a PASS or FAIL in Access Response.
 
 
 ## Interface
