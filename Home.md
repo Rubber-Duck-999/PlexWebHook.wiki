@@ -9,8 +9,9 @@ Communicates with system and External System Controller. Passes on data and imag
 ## Requirements
 
 1. The component must shutdown the network if an unexpected traffic appears.
-1. Upon installation the component must intake an admin password and store it securely. If an access request topic is received it must determine whether the contents match the admin password. If it doesn’t it must publish an access response topic with a TRUE result. If it is successful it must publish an access response topic with FALSE result.
 1. Must check whether on the network currently the expected mac addresses of the user's mobile phones are connected, if so it must publish a Topic with time found of the phone found, Device Found.
+1. If a authentication request is received then the ip address must be translated to whether its the same device communicating. 
+1. If a status update has been received then it must publish in a data info topic if a connection is setup.
 
 
 ## Interface
