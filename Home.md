@@ -18,13 +18,13 @@ Communicates with system and External System Controller. Passes on data and imag
 
 ## Interface
 
-| Subscribe Topics       | Publish Topics          |
-| -----------------------|:-----------------------:|
-| Request Image          | Failure (Network)       |
-| Request Data           | Event NAC               |
-| Authentication Request | Request Database        |
-| Data Info              | Data Response           |
-| Status Update          | Device Found            |
-|                        | Authentication Response |
-| Request Access         | Access Response         |
-|                        | Status message          |
+| Subscribe Topics             | Publish Topics                |
+| -----------------------------|:-----------------------------:|
+| Request Access               | Failure (Network)             |
+| Request Data (TLS)           | Event NAC                     |
+| Authentication Request (TLS) | Request Database              |
+| Data Info                    | Data Response (TLS)           |
+|                              | Device Found                  |
+|                              | Authentication Response (TLS) |
+|                              | Access Response               |
+|                              | Unauthorised Connection       |
