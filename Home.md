@@ -28,4 +28,5 @@ Communicates with system and External System Controller. Passes on data and imag
 |                              | Authentication Response (TLS) |
 |                              | Unauthorised Connection       |
 |                              | Device Request                |
-|                              | Device Update                 |           
+|                              | Device Update                 |  
+|                              | Status (NAC)                  |         
