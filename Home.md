@@ -29,4 +29,12 @@ Communicates with system and External System Controller. Passes on data and imag
 |                              | Unauthorised Connection       |
 |                              | Device Request                |
 |                              | Device Update                 |  
-|                              | Status (NAC)                  |         
+|                              | Status (NAC)                  |     
+
+## Status NAC
+
+* Devices active
+* Blocked devices
+* Unknown devices
+* Allowed Devices
+* Last time ESC connected    
