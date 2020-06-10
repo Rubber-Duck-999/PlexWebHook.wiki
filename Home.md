@@ -15,6 +15,7 @@ Communicates with system and External System Controller. Passes on data and imag
 1. The component must ensure no ssh sessions are running from outside the network.
 1. The component must block all incoming traffic on all known ports unless allowed by EVM connection.
 1. If a device add is received, NAC must publish a Device Update with the details for a new device to be created.
+1. NAC must create a random GUID daily for ESC to use on requests and must publish in GUID Update.
 
 ## Interface
 
@@ -29,7 +30,8 @@ Communicates with system and External System Controller. Passes on data and imag
 |                              | Unauthorised Connection       |
 |                              | Device Request                |
 |                              | Device Update                 |  
-|                              | Status (NAC)                  |     
+|                              | Status (NAC)                  |
+|                              | GUID.Update                   |
 
 ## Status NAC
 
