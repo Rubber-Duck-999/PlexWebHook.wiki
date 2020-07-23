@@ -33,6 +33,12 @@ Communicates with system and External System Controller. Passes on data and imag
 |                              | Status (NAC)                  |
 |                              | GUID.Update                   |
 
+## Event NAC
+
+* Nmap error
+* Blocked Device
+* Unknown Device
+
 ## Status NAC
 
 * Devices active
